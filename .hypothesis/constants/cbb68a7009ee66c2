@@ -1,0 +1,4 @@
+# file: D:\Projects\Eco\Frontend\src\ecocode\models.py
+# hypothesis_version: 6.148.8
+
+['heavy_ml_call', 'high', 'inefficient_loop', 'low', 'medium', 'nested_vectorizable', 'unbatched_inference', 'unbatched_iteration', 'unused_model_output']

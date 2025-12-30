@@ -1,0 +1,4 @@
+# file: D:\Projects\Eco\Frontend\src\ecocode\analysis.py
+# hypothesis_version: 6.148.8
+
+['append', 'computation_line', 'convert', 'decode', 'delete', 'encode', 'execute', 'fetch', 'function call', 'get', 'inner_loop_line', 'insert', 'loop_line', 'method call', 'nesting_depth', 'outer_loop_line', 'pattern_type', 'post', 'process', 'query', 'save', 'send', 'transform', 'update', 'write']

@@ -1,0 +1,4 @@
+# file: D:\Projects\Eco\Frontend\src\ecocode\reporter.py
+# hypothesis_version: 6.148.8
+
+['    ...', '  Original:', '  Suggested:', '-', '=', '???', 'HIGH', 'LOW', 'MED', 'Score Breakdown:', 'analysis_duration_ms', 'analysis_timestamp', 'category', 'code_snippet', 'column', 'description', 'end_column', 'end_line_number', 'explanation', 'file_path', 'green_score', 'issue_contributions', 'issue_id', 'issue_type', 'issues', 'line_number', 'loop_penalty', 'metadata', 'ml_penalty', 'original_code', 'priority', 'refactor_plans', 'severity', 'source_hash', 'suggested_code', 'total_score', '⚠️ Poor', '🌱 Needs Improvement', '🌳 Excellent!', '🌿 Good', '🔴 Critical']

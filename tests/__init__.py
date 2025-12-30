@@ -1,0 +1,1 @@
+"""EcoCode test suite."""

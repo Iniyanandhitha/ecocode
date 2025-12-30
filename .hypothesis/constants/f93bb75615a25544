@@ -1,0 +1,4 @@
+# file: D:\Projects\Eco\Frontend\src\ecocode\analysis.py
+# hypothesis_version: 6.148.8
+
+[0.4, 0.5, '#', '# ecocode: ignore', '#ecocode: ignore', '.', 'AutoModel', 'AutoTokenizer', '__call__', 'append', 'bert', 'classifier', 'computation_line', 'convert', 'decode', 'decoder', 'delete', 'encode', 'encoder', 'estimator', 'execute', 'fetch', 'fit_transform', 'forward', 'from_pretrained', 'function call', 'function_name', 'generate', 'get', 'gpt', 'infer', 'inference', 'inner_loop_line', 'insert', 'joblib', 'keras', 'llm', 'load', 'load_model', 'load_weights', 'loop_line', 'method call', 'model', 'models', 'nesting_depth', 'net', 'network', 'nn', 'outer_loop_line', 'pattern_type', 'pickle', 'post', 'predict', 'predict_log_proba', 'predict_proba', 'predictor', 'process', 'query', 'regressor', 'save', 'send', 'split', 'splitlines', 'tensorflow', 'tf', 'torch', 'transform', 'transformer', 'transformers', 'unknown', 'update', 'write']

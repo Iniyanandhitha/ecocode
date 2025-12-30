@@ -1,0 +1,4 @@
+# file: D:\Projects\Eco\Frontend\src\ecocode\analysis.py
+# hypothesis_version: 6.148.8
+
+['inner_loop_line', 'nesting_depth', 'outer_loop_line']

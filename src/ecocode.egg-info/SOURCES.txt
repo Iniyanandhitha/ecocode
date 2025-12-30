@@ -1,0 +1,9 @@
+pyproject.toml
+src/ecocode/__init__.py
+src/ecocode/models.py
+src/ecocode.egg-info/PKG-INFO
+src/ecocode.egg-info/SOURCES.txt
+src/ecocode.egg-info/dependency_links.txt
+src/ecocode.egg-info/entry_points.txt
+src/ecocode.egg-info/requires.txt
+src/ecocode.egg-info/top_level.txt

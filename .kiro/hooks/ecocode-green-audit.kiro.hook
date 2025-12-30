@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "EcoCode Green Audit",
+  "description": "Runs the ecocode CLI to audit Python files on save, provides analysis results, and suggests a Refactor Plan with carbon savings explanation if the Green Score is below 90.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*.py"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A Python file has been saved. Run the EcoCode auditor by executing python -m ecocode.main --analyze ${file_path} --json.\n\nIf the Green Score is below 100, summarize the detected inefficient_loop or heavy_ml_call issues.\n\nFor each issue, provide the 'Refactor Plan' from the RefactorPlanner.\n\nUse the AWS Pricing MCP to tell the user exactly how much money and carbon they will save by accepting the fix.\n\nPresent the refactored code block and ask: 'Would you like me to apply these sustainability optimizations now?'"
+  }
+}
